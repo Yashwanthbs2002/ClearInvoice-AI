@@ -20,7 +20,7 @@ Checking a long invoice list by hand every day is slow. For each invoice, someon
 
 ## Status
 
-Phase 1 of 8 is done: made-up daily files, the database tables, and a loader that checks every row. The dashboard, chat, RAG and AWS parts are planned and not built yet.
+Phases 1 and 2 of 8 are done: made-up daily files, the database, a loader that checks every row, and a daily report of what is new, approved and still open. The dashboard, chat, RAG and AWS parts are planned and not built yet.
 
 ## Run it on Windows
 
@@ -30,9 +30,9 @@ You need Python 3.13 and PostgreSQL. Run these in PowerShell, from the project f
     .\.venv\Scripts\python.exe -m pip install -r requirements.txt
     .\.venv\Scripts\python.exe scripts\make_sample_data.py
     .\.venv\Scripts\python.exe scripts\setup_database.py
-    .\.venv\Scripts\python.exe scripts\load_file.py data\sample\invoices_2026-12-30.csv
+    .\.venv\Scripts\python.exe scripts\daily_update.py
 
-The last file has three wrong rows on purpose. The loader rejects them and says why.
+The last command loads every new daily file and saves a report in the reports folder. The newest sample file has three wrong rows on purpose, and the loader rejects them. To run the tests, use .\.venv\Scripts\python.exe -m pytest
 
 ## Data
 
