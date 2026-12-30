@@ -1,0 +1,148 @@
+invoice_number,vendor_code,vendor_name,brand,category,invoice_date,amount,status,reason,comment
+INV-00002,V003,Mapleroot Goods,Rootly,Grocery,2026-12-21,46950,Rejected,Goods receipt missing,Goods receipt not created yet
+INV-00003,V007,Redbrook Agencies,Brookly,Fashion,2026-12-21,17200,Pending,Packing list error,Packing list not uploaded
+INV-00013,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-21,154400,Pending,Price difference,Rate not as agreed
+INV-00016,V007,Redbrook Agencies,Brookly,Fashion,2026-12-21,233100,Pending,Quantity mismatch,Short quantity received
+INV-00017,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-21,18100,Approved,,
+INV-00019,V004,Silverfern Retail,Fernix,Fashion,2026-12-21,209450,Pending,Goods receipt missing,Waiting for warehouse confirmation
+INV-00023,V002,Sundial Supplies,Sunora,Home,2026-12-21,70500,Rejected,PO mismatch,Invoice does not match the purchase order
+INV-00024,V002,Sundial Supplies,Sunora,Home,2026-12-21,161300,Rejected,Price difference,Rate not as agreed
+INV-00026,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-21,144300,Pending,Goods receipt missing,Waiting for warehouse confirmation
+INV-00028,V003,Mapleroot Goods,Rootly,Grocery,2026-12-21,48550,Rejected,Tax details wrong,Tax rate is wrong for this item
+INV-00031,V004,Silverfern Retail,Fernix,Fashion,2026-12-22,95200,Pending,Tax details wrong,GST number is not valid
+INV-00032,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-22,32600,Pending,PO mismatch,Invoice does not match the purchase order
+INV-00034,V004,Silverfern Retail,Fernix,Fashion,2026-12-22,59150,Rejected,Tax details wrong,Tax rate is wrong for this item
+INV-00037,V007,Redbrook Agencies,Brookly,Fashion,2026-12-22,27150,Rejected,Price difference,Unit price is higher than the PO price
+INV-00039,V004,Silverfern Retail,Fernix,Fashion,2026-12-22,224650,Pending,PO mismatch,PO number on invoice is wrong
+INV-00041,V002,Sundial Supplies,Sunora,Home,2026-12-22,230400,Approved,,
+INV-00042,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-22,101800,Pending,Packing list error,Packing list does not match the invoice
+INV-00045,V008,Amberfield Stores,Ambera,Electronics,2026-12-22,178250,Rejected,Quantity mismatch,Short quantity received
+INV-00046,V003,Mapleroot Goods,Rootly,Grocery,2026-12-22,126500,Pending,PO mismatch,PO number on invoice is wrong
+INV-00047,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-22,133450,Approved,,
+INV-00050,V004,Silverfern Retail,Fernix,Fashion,2026-12-22,54100,Rejected,Price difference,Unit price is higher than the PO price
+INV-00051,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-22,38550,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00052,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-22,133650,Pending,PO mismatch,Invoice does not match the purchase order
+INV-00054,V002,Sundial Supplies,Sunora,Home,2026-12-22,192700,Approved,,
+INV-00055,V002,Sundial Supplies,Sunora,Home,2026-12-22,92300,Rejected,Tax details wrong,Tax rate is wrong for this item
+INV-00056,V003,Mapleroot Goods,Rootly,Grocery,2026-12-22,33150,Pending,Quantity mismatch,Short quantity received
+INV-00060,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-22,91250,Rejected,Quantity mismatch,Short quantity received
+INV-00064,V006,Pinecrest Wholesale,Pinora,Home,2026-12-23,213650,Approved,,
+INV-00066,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-23,249350,Pending,Packing list error,Packing list does not match the invoice
+INV-00069,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-23,225500,Approved,,
+INV-00070,V006,Pinecrest Wholesale,Pinora,Home,2026-12-23,33650,Rejected,Price difference,Rate not as agreed
+INV-00071,V006,Pinecrest Wholesale,Pinora,Home,2026-12-23,56000,Rejected,Goods receipt missing,Waiting for warehouse confirmation
+INV-00072,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-23,172250,Pending,Goods receipt missing,Waiting for warehouse confirmation
+INV-00073,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-23,57100,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00075,V007,Redbrook Agencies,Brookly,Fashion,2026-12-23,5150,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00076,V004,Silverfern Retail,Fernix,Fashion,2026-12-23,242550,Rejected,Price difference,Rate not as agreed
+INV-00078,V008,Amberfield Stores,Ambera,Electronics,2026-12-23,74500,Rejected,Goods receipt missing,Goods receipt not created yet
+INV-00081,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-23,199600,Rejected,PO mismatch,PO number on invoice is wrong
+INV-00082,V008,Amberfield Stores,Ambera,Electronics,2026-12-23,240750,Approved,,
+INV-00083,V008,Amberfield Stores,Ambera,Electronics,2026-12-23,104900,Approved,,
+INV-00084,V002,Sundial Supplies,Sunora,Home,2026-12-23,94600,Approved,,
+INV-00085,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-23,107050,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00087,V008,Amberfield Stores,Ambera,Electronics,2026-12-23,211750,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00088,V003,Mapleroot Goods,Rootly,Grocery,2026-12-23,199400,Pending,Goods receipt missing,Waiting for warehouse confirmation
+INV-00090,V004,Silverfern Retail,Fernix,Fashion,2026-12-23,185150,Pending,Quantity mismatch,Short quantity received
+INV-00091,V002,Sundial Supplies,Sunora,Home,2026-12-24,132400,Pending,PO mismatch,PO number on invoice is wrong
+INV-00093,V002,Sundial Supplies,Sunora,Home,2026-12-24,104450,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00095,V006,Pinecrest Wholesale,Pinora,Home,2026-12-24,212200,Rejected,Packing list error,Packing list does not match the invoice
+INV-00098,V007,Redbrook Agencies,Brookly,Fashion,2026-12-24,218700,Rejected,PO mismatch,Invoice does not match the purchase order
+INV-00100,V006,Pinecrest Wholesale,Pinora,Home,2026-12-24,40450,Approved,,
+INV-00101,V004,Silverfern Retail,Fernix,Fashion,2026-12-24,238400,Rejected,Price difference,Rate not as agreed
+INV-00102,V006,Pinecrest Wholesale,Pinora,Home,2026-12-24,207450,Pending,Packing list error,Packing list not uploaded
+INV-00103,V008,Amberfield Stores,Ambera,Electronics,2026-12-24,150300,Pending,PO mismatch,Invoice does not match the purchase order
+INV-00104,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-24,118150,Rejected,Tax details wrong,GST number is not valid
+INV-00105,V004,Silverfern Retail,Fernix,Fashion,2026-12-24,103850,Rejected,Packing list error,Packing list does not match the invoice
+INV-00106,V008,Amberfield Stores,Ambera,Electronics,2026-12-24,103400,Approved,,
+INV-00107,V008,Amberfield Stores,Ambera,Electronics,2026-12-24,12050,Pending,Price difference,Rate not as agreed
+INV-00108,V004,Silverfern Retail,Fernix,Fashion,2026-12-24,104650,Pending,Price difference,Rate not as agreed
+INV-00109,V008,Amberfield Stores,Ambera,Electronics,2026-12-24,222450,Approved,,
+INV-00113,V004,Silverfern Retail,Fernix,Fashion,2026-12-24,203300,Pending,PO mismatch,Invoice does not match the purchase order
+INV-00115,V003,Mapleroot Goods,Rootly,Grocery,2026-12-24,10750,Rejected,Quantity mismatch,Billed quantity is more than received
+INV-00116,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-24,27300,Approved,,
+INV-00119,V003,Mapleroot Goods,Rootly,Grocery,2026-12-24,108400,Pending,Packing list error,Packing list not uploaded
+INV-00121,V007,Redbrook Agencies,Brookly,Fashion,2026-12-25,5450,Rejected,Tax details wrong,Tax rate is wrong for this item
+INV-00122,V007,Redbrook Agencies,Brookly,Fashion,2026-12-25,81800,Approved,,
+INV-00123,V008,Amberfield Stores,Ambera,Electronics,2026-12-25,186050,Pending,Goods receipt missing,Goods receipt not created yet
+INV-00124,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-25,58650,Approved,,
+INV-00125,V008,Amberfield Stores,Ambera,Electronics,2026-12-25,16800,Rejected,Packing list error,Packing list not uploaded
+INV-00127,V002,Sundial Supplies,Sunora,Home,2026-12-25,51450,Pending,PO mismatch,PO number on invoice is wrong
+INV-00128,V003,Mapleroot Goods,Rootly,Grocery,2026-12-25,124500,Rejected,Price difference,Rate not as agreed
+INV-00129,V007,Redbrook Agencies,Brookly,Fashion,2026-12-25,198400,Pending,Price difference,Rate not as agreed
+INV-00130,V003,Mapleroot Goods,Rootly,Grocery,2026-12-25,83050,Rejected,Price difference,Unit price is higher than the PO price
+INV-00131,V002,Sundial Supplies,Sunora,Home,2026-12-25,174950,Approved,,
+INV-00132,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-25,127250,Rejected,Quantity mismatch,Short quantity received
+INV-00133,V003,Mapleroot Goods,Rootly,Grocery,2026-12-25,225600,Approved,,
+INV-00135,V006,Pinecrest Wholesale,Pinora,Home,2026-12-25,102800,Approved,,
+INV-00137,V007,Redbrook Agencies,Brookly,Fashion,2026-12-25,67300,Pending,Price difference,Unit price is higher than the PO price
+INV-00138,V003,Mapleroot Goods,Rootly,Grocery,2026-12-25,246700,Pending,Tax details wrong,GST number is not valid
+INV-00139,V008,Amberfield Stores,Ambera,Electronics,2026-12-25,220400,Pending,Packing list error,Packing list not uploaded
+INV-00140,V003,Mapleroot Goods,Rootly,Grocery,2026-12-25,68200,Pending,Price difference,Rate not as agreed
+INV-00142,V006,Pinecrest Wholesale,Pinora,Home,2026-12-25,223550,Pending,Goods receipt missing,Waiting for warehouse confirmation
+INV-00143,V008,Amberfield Stores,Ambera,Electronics,2026-12-25,19700,Rejected,Tax details wrong,GST number is not valid
+INV-00144,V004,Silverfern Retail,Fernix,Fashion,2026-12-25,122700,Approved,,
+INV-00145,V007,Redbrook Agencies,Brookly,Fashion,2026-12-25,46150,Approved,,
+INV-00147,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-25,158500,Pending,Quantity mismatch,Billed quantity is more than received
+INV-00148,V004,Silverfern Retail,Fernix,Fashion,2026-12-25,173750,Rejected,Tax details wrong,GST number is not valid
+INV-00149,V003,Mapleroot Goods,Rootly,Grocery,2026-12-25,37300,Rejected,PO mismatch,Invoice does not match the purchase order
+INV-00151,V003,Mapleroot Goods,Rootly,Grocery,2026-12-26,190800,Pending,Price difference,Rate not as agreed
+INV-00152,V003,Mapleroot Goods,Rootly,Grocery,2026-12-26,45550,Pending,Price difference,Rate not as agreed
+INV-00153,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-26,156750,Approved,,
+INV-00154,V008,Amberfield Stores,Ambera,Electronics,2026-12-26,153550,Pending,PO mismatch,Invoice does not match the purchase order
+INV-00155,V006,Pinecrest Wholesale,Pinora,Home,2026-12-26,168050,Pending,Packing list error,Packing list not uploaded
+INV-00156,V002,Sundial Supplies,Sunora,Home,2026-12-26,42500,Rejected,Price difference,Unit price is higher than the PO price
+INV-00157,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-26,141600,Pending,Packing list error,Packing list not uploaded
+INV-00158,V004,Silverfern Retail,Fernix,Fashion,2026-12-26,232000,Pending,Packing list error,Packing list not uploaded
+INV-00159,V004,Silverfern Retail,Fernix,Fashion,2026-12-26,65400,Rejected,Quantity mismatch,Billed quantity is more than received
+INV-00160,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-26,58200,Rejected,PO mismatch,Invoice does not match the purchase order
+INV-00161,V003,Mapleroot Goods,Rootly,Grocery,2026-12-26,15550,Pending,Packing list error,Packing list not uploaded
+INV-00162,V006,Pinecrest Wholesale,Pinora,Home,2026-12-26,246150,Approved,,
+INV-00163,V003,Mapleroot Goods,Rootly,Grocery,2026-12-26,26450,Pending,Quantity mismatch,Short quantity received
+INV-00164,V002,Sundial Supplies,Sunora,Home,2026-12-26,31000,Approved,,
+INV-00165,V006,Pinecrest Wholesale,Pinora,Home,2026-12-26,248150,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00166,V004,Silverfern Retail,Fernix,Fashion,2026-12-26,22750,Rejected,Tax details wrong,Tax rate is wrong for this item
+INV-00167,V008,Amberfield Stores,Ambera,Electronics,2026-12-26,17750,Pending,Goods receipt missing,Waiting for warehouse confirmation
+INV-00168,V007,Redbrook Agencies,Brookly,Fashion,2026-12-26,49200,Pending,Price difference,Rate not as agreed
+INV-00169,V002,Sundial Supplies,Sunora,Home,2026-12-26,136900,Rejected,Packing list error,Packing list not uploaded
+INV-00170,V002,Sundial Supplies,Sunora,Home,2026-12-26,117600,Rejected,PO mismatch,Invoice does not match the purchase order
+INV-00171,V007,Redbrook Agencies,Brookly,Fashion,2026-12-26,222300,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00172,V007,Redbrook Agencies,Brookly,Fashion,2026-12-26,51850,Approved,,
+INV-00173,V007,Redbrook Agencies,Brookly,Fashion,2026-12-26,98550,Approved,,
+INV-00174,V008,Amberfield Stores,Ambera,Electronics,2026-12-26,175350,Rejected,Price difference,Unit price is higher than the PO price
+INV-00175,V006,Pinecrest Wholesale,Pinora,Home,2026-12-26,133000,Rejected,Price difference,Rate not as agreed
+INV-00176,V006,Pinecrest Wholesale,Pinora,Home,2026-12-26,199250,Pending,PO mismatch,PO number on invoice is wrong
+INV-00177,V002,Sundial Supplies,Sunora,Home,2026-12-26,181850,Approved,,
+INV-00178,V003,Mapleroot Goods,Rootly,Grocery,2026-12-26,29550,Rejected,Tax details wrong,Tax rate is wrong for this item
+INV-00179,V002,Sundial Supplies,Sunora,Home,2026-12-26,149800,Rejected,Price difference,Rate not as agreed
+INV-00180,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-26,132950,Pending,Quantity mismatch,Billed quantity is more than received
+INV-00181,V008,Amberfield Stores,Ambera,Electronics,2026-12-27,236200,Rejected,Goods receipt missing,Waiting for warehouse confirmation
+INV-00182,V006,Pinecrest Wholesale,Pinora,Home,2026-12-27,185100,Pending,PO mismatch,Invoice does not match the purchase order
+INV-00183,V008,Amberfield Stores,Ambera,Electronics,2026-12-27,129000,Pending,Goods receipt missing,Goods receipt not created yet
+INV-00184,V006,Pinecrest Wholesale,Pinora,Home,2026-12-27,35350,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00185,V008,Amberfield Stores,Ambera,Electronics,2026-12-27,28300,Pending,Packing list error,Packing list does not match the invoice
+INV-00186,V002,Sundial Supplies,Sunora,Home,2026-12-27,41950,Rejected,Goods receipt missing,Waiting for warehouse confirmation
+INV-00187,V008,Amberfield Stores,Ambera,Electronics,2026-12-27,232000,Rejected,Tax details wrong,GST number is not valid
+INV-00188,V008,Amberfield Stores,Ambera,Electronics,2026-12-27,82100,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00189,V003,Mapleroot Goods,Rootly,Grocery,2026-12-27,189500,Pending,Packing list error,Packing list does not match the invoice
+INV-00190,V002,Sundial Supplies,Sunora,Home,2026-12-27,75650,Pending,Tax details wrong,GST number is not valid
+INV-00191,V008,Amberfield Stores,Ambera,Electronics,2026-12-27,219650,Rejected,Price difference,Unit price is higher than the PO price
+INV-00192,V006,Pinecrest Wholesale,Pinora,Home,2026-12-27,120850,Pending,Quantity mismatch,Short quantity received
+INV-00193,V006,Pinecrest Wholesale,Pinora,Home,2026-12-27,249850,Pending,Goods receipt missing,Waiting for warehouse confirmation
+INV-00194,V002,Sundial Supplies,Sunora,Home,2026-12-27,43700,Rejected,Quantity mismatch,Short quantity received
+INV-00195,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-27,66550,Pending,Quantity mismatch,Billed quantity is more than received
+INV-00196,V003,Mapleroot Goods,Rootly,Grocery,2026-12-27,132050,Rejected,Quantity mismatch,Short quantity received
+INV-00197,V003,Mapleroot Goods,Rootly,Grocery,2026-12-27,39700,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00198,V006,Pinecrest Wholesale,Pinora,Home,2026-12-27,220600,Pending,PO mismatch,Invoice does not match the purchase order
+INV-00199,V006,Pinecrest Wholesale,Pinora,Home,2026-12-27,153500,Pending,Packing list error,Packing list not uploaded
+INV-00200,V004,Silverfern Retail,Fernix,Fashion,2026-12-27,204150,Pending,Quantity mismatch,Billed quantity is more than received
+INV-00201,V003,Mapleroot Goods,Rootly,Grocery,2026-12-27,36600,Pending,PO mismatch,PO number on invoice is wrong
+INV-00202,V001,Bluekite Traders,Kitewave,Mobiles,2026-12-27,142900,Rejected,Goods receipt missing,Goods receipt not created yet
+INV-00203,V007,Redbrook Agencies,Brookly,Fashion,2026-12-27,71450,Pending,PO mismatch,PO number on invoice is wrong
+INV-00204,V008,Amberfield Stores,Ambera,Electronics,2026-12-27,173250,Pending,Packing list error,Packing list not uploaded
+INV-00205,V008,Amberfield Stores,Ambera,Electronics,2026-12-27,121700,Rejected,Tax details wrong,Tax rate is wrong for this item
+INV-00206,V004,Silverfern Retail,Fernix,Fashion,2026-12-27,102950,Pending,Tax details wrong,Tax rate is wrong for this item
+INV-00207,V004,Silverfern Retail,Fernix,Fashion,2026-12-27,238600,Pending,Quantity mismatch,Short quantity received
+INV-00208,V005,Orbit Lane Exports,Orbino,Electronics,2026-12-27,210950,Rejected,Price difference,Rate not as agreed
+INV-00209,V003,Mapleroot Goods,Rootly,Grocery,2026-12-27,61650,Pending,PO mismatch,PO number on invoice is wrong
+INV-00210,V008,Amberfield Stores,Ambera,Electronics,2026-12-27,232100,Pending,Quantity mismatch,Billed quantity is more than received
