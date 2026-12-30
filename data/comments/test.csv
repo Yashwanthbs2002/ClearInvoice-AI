@@ -1,0 +1,49 @@
+comment,reason
+vendor needs to attach the packing list,Packing list error
+pckg list missing,Packing list error
+carton wise details are not given,Packing list error
+wrong PL attached for this shipment,Packing list error
+packing sheet and invoice show different items,Packing list error
+list of packed items is not signed,Packing list error
+need clear copy of packing slip,Packing list error
+box labels do not match the list shared,Packing list error
+this invoice is linked to the wrong order,PO mismatch
+PO is closed so we cannot process,PO mismatch
+purchase order no. not mentioned,PO mismatch
+product was never ordered in this PO,PO mismatch
+please raise invoice against the new PO,PO mismatch
+order was cancelled last week,PO mismatch
+P.O. validity is over,PO mismatch
+vendor code is not same as in the order,PO mismatch
+we received 8 less than the bill,Quantity mismatch
+"invoice says 200 pcs, actual 180",Quantity mismatch
+qty to be corrected,Quantity mismatch
+short supply by vendor,Quantity mismatch
+billed for more pieces than delivered,Quantity mismatch
+damaged items must be removed from the bill,Quantity mismatch
+"extra 10 units came, not billed properly",Quantity mismatch
+count is not matching,Quantity mismatch
+rate is higher than last agreed,Price difference
+charged 499 but approved is 450,Price difference
+agreed discount was not given,Price difference
+vendor has to match contract pricing,Price difference
+transport cost added without approval,Price difference
+per unit cost is not correct,Price difference
+price revision not approved,Price difference
+billing is costlier than quotation,Price difference
+GST no. is inactive,Tax details wrong
+wrong HSN used,Tax details wrong
+tax percent should be 5 not 12,Tax details wrong
+IRN not generated,Tax details wrong
+SGST missing on the bill,Tax details wrong
+gstin of our company is typed wrong,Tax details wrong
+tax total does not add up,Tax details wrong
+vendor has not filed GST,Tax details wrong
+goods not received at our end,Goods receipt missing
+GRN is yet to be made,Goods receipt missing
+warehouse team has not updated receipt,Goods receipt missing
+vehicle is waiting for unloading,Goods receipt missing
+no POD uploaded,Goods receipt missing
+item is on the way,Goods receipt missing
+inwarding not finished,Goods receipt missing
+hold until stock is checked in,Goods receipt missing

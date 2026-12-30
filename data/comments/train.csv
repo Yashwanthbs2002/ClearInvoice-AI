@@ -1,0 +1,121 @@
+comment,reason
+Packing list not uploaded,Packing list error
+Packing list does not match the invoice,Packing list error
+"PL missing in portal, pls upload",Packing list error
+Vendor uploaded wrong packing list,Packing list error
+"Packing slip is not readable, upload again",Packing list error
+Carton details on packing list are different from invoice,Packing list error
+No packing document attached,Packing list error
+Packing list is for another shipment,Packing list error
+Please share corrected PL,Packing list error
+Packing list has no stamp or signature,Packing list error
+Box count in packing list is not filled,Packing list error
+"Attached file is blank, need packing list",Packing list error
+PL uploaded twice but both are old versions,Packing list error
+Item codes in the packing list do not match,Packing list error
+Packing list date is before the PO date,Packing list error
+"Upload packing list in PDF, the current file does not open",Packing list error
+"Need packing list for all 4 cartons, only 2 given",Packing list error
+SKU names on packing slip are wrong,Packing list error
+Packing list pending from vendor side,Packing list error
+"Document rejected, packing details incomplete",Packing list error
+PO number on invoice is wrong,PO mismatch
+Invoice does not match the purchase order,PO mismatch
+PO not found in system,PO mismatch
+Purchase order is already closed,PO mismatch
+"PO expired, vendor to get a new PO",PO mismatch
+Invoice raised against cancelled PO,PO mismatch
+"Wrong PO reference, please correct",PO mismatch
+PO number missing on the invoice,PO mismatch
+"Two PO numbers on one invoice, need separate invoices",PO mismatch
+Vendor name on PO is different,PO mismatch
+Item is not part of this PO,PO mismatch
+Ship to address is not same as purchase order,PO mismatch
+Invoice raised before PO was created,PO mismatch
+PO belongs to another vendor code,PO mismatch
+Order number does not exist,PO mismatch
+Purchase order not approved yet,PO mismatch
+Kindly mention the correct PO,PO mismatch
+PO line item not matching with invoice line,PO mismatch
+Old purchase order used for new supply,PO mismatch
+PO amendment is pending,PO mismatch
+Billed quantity is more than received,Quantity mismatch
+Short quantity received,Quantity mismatch
+"Invoice qty 100, received only 90",Quantity mismatch
+Qty mismatch between invoice and GRN,Quantity mismatch
+Excess units billed,Quantity mismatch
+5 pieces short in delivery,Quantity mismatch
+Units received are less than units billed,Quantity mismatch
+Quantity on invoice should be reduced,Quantity mismatch
+Vendor billed for damaged pieces also,Quantity mismatch
+Received count is not equal to invoice count,Quantity mismatch
+"Shortage of 12 units, credit note needed",Quantity mismatch
+Extra quantity supplied without approval,Quantity mismatch
+Invoice shows 50 nos but we got 48,Quantity mismatch
+Two boxes less than billed,Quantity mismatch
+"Qty difference, please revise invoice",Quantity mismatch
+Billed units and accepted units are different,Quantity mismatch
+Partial delivery but full quantity billed,Quantity mismatch
+Returned units are not deducted from the bill,Quantity mismatch
+More units invoiced than ordered,Quantity mismatch
+Number of pieces is wrong,Quantity mismatch
+Unit price is higher than the PO price,Price difference
+Rate not as agreed,Price difference
+Price on invoice is different from contract,Price difference
+Cost per unit is more than approved rate,Price difference
+Discount not applied on invoice,Price difference
+"Old rate used, new price is lower",Price difference
+MRP and cost price are swapped,Price difference
+"Invoice rate 250, agreed rate 230",Price difference
+Price change was not approved by category team,Price difference
+"Freight charged extra, not agreed",Price difference
+Please revise the rate as per agreement,Price difference
+Unit cost mismatch,Price difference
+Vendor increased price without informing,Price difference
+Promo discount of 10 percent is missing,Price difference
+Overcharged per piece,Price difference
+Price difference needs debit note,Price difference
+Basic price is wrong,Price difference
+Rates do not match the price list,Price difference
+Margin is not as per agreement,Price difference
+Cost price needs correction,Price difference
+GST number is not valid,Tax details wrong
+Tax rate is wrong for this item,Tax details wrong
+GSTIN missing on invoice,Tax details wrong
+HSN code is incorrect,Tax details wrong
+IGST charged in place of CGST and SGST,Tax details wrong
+Tax amount calculation is wrong,Tax details wrong
+"18 percent GST charged, should be 12 percent",Tax details wrong
+GST registration of vendor is cancelled,Tax details wrong
+Wrong state code in GSTIN,Tax details wrong
+E-invoice IRN is missing,Tax details wrong
+Tax not shown separately,Tax details wrong
+HSN not mentioned for two items,Tax details wrong
+GST return not filed by vendor,Tax details wrong
+Buyer GST number is wrong,Tax details wrong
+CGST and SGST values are not equal,Tax details wrong
+Tax invoice format is not correct,Tax details wrong
+TCS amount added wrongly,Tax details wrong
+PAN and GST details do not match,Tax details wrong
+QR code for e-invoice not present,Tax details wrong
+Taxable value is not matching,Tax details wrong
+Goods receipt not created yet,Goods receipt missing
+Waiting for warehouse confirmation,Goods receipt missing
+GRN pending,Goods receipt missing
+GRN not done by warehouse team,Goods receipt missing
+Material reached but not inwarded,Goods receipt missing
+Inward entry is missing in system,Goods receipt missing
+Stock not yet received at warehouse,Goods receipt missing
+Shipment is still in transit,Goods receipt missing
+Warehouse to confirm receipt,Goods receipt missing
+No receiving proof available,Goods receipt missing
+"Goods are at the gate, unloading pending",Goods receipt missing
+Delivery not marked as complete,Goods receipt missing
+"Quality check pending, receipt on hold",Goods receipt missing
+GRN number is not available,Goods receipt missing
+Need proof of delivery,Goods receipt missing
+Receiving is delayed due to audit,Goods receipt missing
+Truck reported but not unloaded,Goods receipt missing
+Warehouse has not acknowledged the goods,Goods receipt missing
+Inbound not closed,Goods receipt missing
+"Receipt entry failed, warehouse to retry",Goods receipt missing
