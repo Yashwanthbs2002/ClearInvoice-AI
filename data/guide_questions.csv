@@ -1,0 +1,31 @@
+question,reason,section
+"the document that lists what is in each box is not there, what now?",Packing list error,What the vendor should do
+vendor asks how to fix a rejected packing list,Packing list error,What the vendor should do
+can I approve when the carton list is missing?,Packing list error,What our team should do
+why do we need the packing list at all?,Packing list error,What it means
+how can vendors avoid packing list problems next time?,Packing list error,How to prevent it
+the order was already closed when the bill came,PO mismatch,What the vendor should do
+what does PO mismatch mean?,PO mismatch,What it means
+who should extend an expired purchase order?,PO mismatch,What our team should do
+"supplier used the wrong order number, how should they correct it?",PO mismatch,What the vendor should do
+tips to stop wrong PO numbers,PO mismatch,How to prevent it
+"we got fewer pieces than they billed, what must the supplier send?",Quantity mismatch,What the vendor should do
+"vendor says he delivered everything but the warehouse count is lower, what do we do?",Quantity mismatch,What our team should do
+do we pay for damaged units?,Quantity mismatch,What our team should do
+reasons why billed and received units differ,Quantity mismatch,What it means
+how to avoid shortage disputes at unloading,Quantity mismatch,How to prevent it
+they charged more than the agreed rate,Price difference,What the vendor should do
+"freight was added to the bill, what kind of problem is it?",Price difference,What it means
+"the new price was approved but the order still shows the old one, what should we do?",Price difference,What our team should do
+"supplier forgot to give the discount, what should he send?",Price difference,What the vendor should do
+how do we stop price disputes before shipping?,Price difference,How to prevent it
+"GSTIN is invalid, what should the supplier do?",Tax details wrong,What the vendor should do
+where can I check if a GST number is real?,Tax details wrong,What our team should do
+may I correct the tax amount myself?,Tax details wrong,What our team should do
+what counts as wrong tax details?,Tax details wrong,What it means
+how to keep HSN codes correct,Tax details wrong,How to prevent it
+"there is no GRN, does the vendor need to change the invoice?",Goods receipt missing,What the vendor should do
+"goods are at the gate but not entered in the system, who do I ask?",Goods receipt missing,What our team should do
+what is a missing goods receipt?,Goods receipt missing,What it means
+"truck has not arrived yet, what should the supplier share?",Goods receipt missing,What the vendor should do
+how to make deliveries smoother so the receipt is not late,Goods receipt missing,How to prevent it
