@@ -1,4 +1,4 @@
-"""Print the daily report: what changed, and which reasons block the most money."""
+"""Build the daily report: what changed, and which reasons block the most money."""
 
 from pathlib import Path
 
@@ -18,10 +18,22 @@ OPEN_BY_REASON = """
 """
 
 
-def print_table(title, rows):
-    print(f"\n{title}")
+def table_lines(title, rows):
+    lines = ["", title]
     for name, count, amount in rows:
-        print(f"  {name:<22} {count:>4} invoices {amount:>15,.2f}")
+        lines.append(f"  {name:<22} {count:>4} invoices {amount:>15,.2f}")
+    return lines
+
+
+def build_report(connection):
+    """Return the newest report day and the report text."""
+    day = connection.execute("SELECT max(report_date) FROM invoice_daily_status").fetchone()[0]
+    changes = connection.execute(CHANGES_SQL.read_text(encoding="utf-8")).fetchall()
+    reasons = connection.execute(OPEN_BY_REASON).fetchall()
+    lines = [f"Daily report for {day}"]
+    lines += table_lines("Changes since the last report", changes)
+    lines += table_lines("Open invoices by reason", reasons)
+    return day, "\n".join(lines) + "\n"
 
 
 def main():
@@ -30,13 +42,7 @@ def main():
         host=settings.db_host, port=settings.db_port, dbname=settings.db_name,
         user=settings.db_user, password=settings.db_password,
     ) as connection:
-        day = connection.execute("SELECT max(report_date) FROM invoice_daily_status").fetchone()[0]
-        changes = connection.execute(CHANGES_SQL.read_text(encoding="utf-8")).fetchall()
-        reasons = connection.execute(OPEN_BY_REASON).fetchall()
-
-    print(f"Daily report for {day}")
-    print_table("Changes since the last report", changes)
-    print_table("Open invoices by reason", reasons)
+        print(build_report(connection)[1])
 
 
 if __name__ == "__main__":
