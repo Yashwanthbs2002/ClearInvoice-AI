@@ -15,7 +15,7 @@ REQUIRED = ["invoice_number", "vendor_code", "vendor_name", "brand", "category"]
 
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(env_file=".env", hide_input_in_errors=True)
+    model_config = SettingsConfigDict(env_file=".env", extra="ignore", hide_input_in_errors=True)
     db_host: str
     db_port: int
     db_name: str
