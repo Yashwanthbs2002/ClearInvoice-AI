@@ -43,7 +43,8 @@ def create_user_and_database(admin_password, app_password):
 def save_settings(app_password):
     ENV_FILE.write_text(
         f"DB_HOST={HOST}\nDB_PORT={PORT}\nDB_NAME={DATABASE}\n"
-        f"DB_USER={APP_USER}\nDB_PASSWORD={app_password}\n",
+        f"DB_USER={APP_USER}\nDB_PASSWORD={app_password}\n"
+        f"APP_API_KEY={secrets.token_urlsafe(32)}\n",
         encoding="utf-8",
     )
     print("Settings saved in .env")
