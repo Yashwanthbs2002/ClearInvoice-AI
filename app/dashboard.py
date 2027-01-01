@@ -1,35 +1,11 @@
 """The dashboard. It gets everything from the API and never touches the database."""
 
-import os
-
-import httpx
 import pandas as pd
 import streamlit as st
-from pydantic_settings import BaseSettings, SettingsConfigDict
 
-API_URL = os.environ.get("API_URL", "http://127.0.0.1:8010")
+from app.api_client import ask_api
+
 GROUP_NAMES = {"Reason": "reason", "Category": "category", "Vendor": "vendor_name", "Status": "status"}
-
-
-class DashboardSettings(BaseSettings):
-    model_config = SettingsConfigDict(env_file=".env", extra="ignore", hide_input_in_errors=True)
-    app_api_key: str
-
-
-def ask_api(path, params):
-    """Return the API answer, or stop the page with a clear message."""
-    headers = {"X-API-Key": DashboardSettings().app_api_key}
-    try:
-        response = httpx.get(API_URL + path, params=params, headers=headers, timeout=10)
-        response.raise_for_status()
-    except httpx.HTTPStatusError as error:
-        st.error(f"The API answered with error {error.response.status_code}.")
-        st.stop()
-    except httpx.RequestError:
-        st.error("The API is not running. Start the app with start.ps1.")
-        st.stop()
-    return response.json()
-
 
 st.set_page_config(page_title="ClearInvoice AI", layout="wide")
 st.title("ClearInvoice AI")
