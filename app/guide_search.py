@@ -58,3 +58,9 @@ class GuideSearch:
         """Return the best chunks. When the reason is known, only its guide is used."""
         chunks = [self.chunks[number] for number in self.by_both(question)]
         return [chunk for chunk in chunks if reason in (None, chunk["reason"])][:count]
+
+    def is_close(self, question, chunk, limit=0.60):
+        """False when the best chunk is about something else. Distance 0 is the same meaning."""
+        found = self.collection.query(query_texts=[question], n_results=len(self.chunks))
+        place = found["ids"][0].index(str(self.chunks.index(chunk)))
+        return found["distances"][0][place] <= limit

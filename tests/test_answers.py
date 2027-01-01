@@ -2,7 +2,7 @@
 
 import pytest
 
-from app.answers import NO_ANSWER, Draft, answer_question
+from app.answers import AI_IS_DOWN, NO_ANSWER, Draft, answer_question
 from app.guide_search import GuideSearch
 
 QUESTION = "What should the vendor do about a packing list error?"
@@ -45,3 +45,12 @@ def test_guide_is_shown_when_the_llm_fails(search):
     result = answer_question(QUESTION, search, FakeLlm(TimeoutError()))
     assert result["mode"] == "guide only"
     assert "PDF" in result["answer"]
+
+
+@pytest.mark.parametrize("question", [
+    "What is the salary of a warehouse manager?",
+    "How do I connect to the office wifi?",
+])
+def test_unrelated_guide_is_not_shown_when_the_llm_fails(search, question):
+    result = answer_question(question, search, FakeLlm(TimeoutError()))
+    assert result == {"mode": "unavailable", "answer": AI_IS_DOWN, "sources": []}
