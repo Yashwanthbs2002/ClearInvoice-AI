@@ -1,5 +1,7 @@
 # ClearInvoice AI
 
+All tests run on GitHub for every push: [see the newest results](https://github.com/Yashwanthbs2002/ClearInvoice-AI/actions/workflows/tests.yml).
+
 An assistant that shows which vendor invoices are pending or rejected, why, and what to do next.
 
 ## The problem
