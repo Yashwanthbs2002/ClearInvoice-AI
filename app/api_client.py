@@ -7,6 +7,10 @@ import streamlit as st
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 API_URL = os.environ.get("API_URL", "http://127.0.0.1:8010")
+HELP = {
+    404: "The API is an older version. Press Ctrl+C in the app's terminal, then run start.ps1 again.",
+    503: "The database is not running, or the Gemini key is missing.",
+}
 
 
 class ClientSettings(BaseSettings):
@@ -21,7 +25,8 @@ def finish(call, path, **options):
         response = call(API_URL + path, headers=headers, **options)
         response.raise_for_status()
     except httpx.HTTPStatusError as error:
-        st.error(f"The API answered with error {error.response.status_code}.")
+        code = error.response.status_code
+        st.error(HELP.get(code, f"The API answered with error {code}."))
         st.stop()
     except httpx.TimeoutException:
         st.error("The answer took too long. Please try again.")
