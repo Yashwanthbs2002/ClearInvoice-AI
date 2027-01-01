@@ -20,7 +20,7 @@ Checking a long invoice list by hand every day is slow. For each invoice, someon
 
 ## Status
 
-Phases 1 to 4 of 8 are done: made-up daily files, the database, a loader that checks every row, a daily report, an API with a key, a dashboard, a model that sorts rejection comments, and an assistant page that answers from the guides and shows its sources. The LangChain agent that also answers from invoice data, and the AWS parts, are planned and not built yet. AI answers need your own Gemini key: .\.venv\Scripts\python.exe -m app.set_gemini_key
+Phases 1 to 5 of 8 are done: made-up daily files, the database, a loader that checks every row, a daily report, an API with a key, a dashboard, a model that sorts rejection comments, answers from the guides with their sources, and a chat with a LangChain agent. The agent chooses between fixed invoice queries and the guide search, and its database user can only read. More testing and the AWS parts are planned and not done yet. AI answers need your own Gemini key: .\.venv\Scripts\python.exe -m app.set_gemini_key
 
 ## Run it on Windows
 

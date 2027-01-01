@@ -7,6 +7,8 @@ from pathlib import Path
 import psycopg
 from psycopg import sql
 
+from add_reader import add_reader
+
 HOST, PORT = "localhost", 5432
 DATABASE = "clearinvoice"
 APP_USER = "clearinvoice_app"
@@ -73,6 +75,7 @@ def main():
         raise SystemExit(f"Could not set up the database. Check the postgres password and run this again.\n{error}")
     save_settings(app_password)
     create_tables(app_password)
+    add_reader(admin_password)
 
 
 if __name__ == "__main__":
