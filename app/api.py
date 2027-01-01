@@ -13,6 +13,7 @@ from fastapi.security import APIKeyHeader
 from pydantic import BaseModel, Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from app.assistant_api import router
 from app.database import connect
 from app.queries import OPEN, find_invoices, make_filters, totals_by
 
@@ -100,3 +101,6 @@ def summary(connection: Connection, filters: Filters, group_by: Group = "reason"
         amount=sum((row["amount"] for row in groups), Decimal(0)),
         groups=groups,
     )
+
+
+app.include_router(router, dependencies=[Depends(check_key)])
