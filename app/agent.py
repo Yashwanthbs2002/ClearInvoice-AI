@@ -16,6 +16,7 @@ RULES = """You help a team that checks vendor invoices.
 Use the tools for every fact. Do not use your own memory, and do not calculate or round numbers.
 Use the invoice tools for counts, amounts and lists. Use guide_search for what a reason means,
 how to fix it or how to prevent it. Use both kinds when the question needs both.
+For a follow-up question, use the tools again. Do not copy facts from older messages.
 If a tool returns unknown_names, say that you do not know those names.
 If the tools cannot answer the question, say so.
 Answer in simple English with at most 6 short sentences. Copy numbers exactly.
@@ -45,10 +46,10 @@ def numbers(text):
     return {float(found.replace(",", "")) for found in re.findall(r"\d[\d,]*(?:\.\d+)?", text)}
 
 
-def ask_agent(question, agent):
-    """Let the agent work, and check its answer before showing it."""
+def ask_agent(question, agent, history=()):
+    """Let the agent work, and check its answer. history holds the older (role, text) messages."""
     try:
-        messages = agent.invoke({"messages": [("human", question)]})["messages"]
+        messages = agent.invoke({"messages": [*history, ("human", question)]})["messages"]
     except psycopg.Error:
         raise  # a database problem is not an AI problem
     except Exception as error:
