@@ -1,0 +1,11 @@
+# These files never go into the image. Passwords are given when the container starts.
+.env
+.git
+.github
+.venv
+.pytest_cache
+**/__pycache__
+data/private
+reports
+tests
+docs

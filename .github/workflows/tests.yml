@@ -11,7 +11,7 @@ permissions:
 jobs:
   tests:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
 
     services:
       postgres:
@@ -43,3 +43,12 @@ jobs:
 
       - name: Run the tests
         run: python -m pytest -q
+
+      - name: Build the Docker image
+        run: docker build --tag clearinvoice .
+
+      - name: Start the container and check it
+        run: |
+          docker run --detach --name clearinvoice --network host --env-file .env clearinvoice
+          docker exec clearinvoice python scripts/check_container.py || (docker logs clearinvoice; exit 1)
+          docker stop clearinvoice
