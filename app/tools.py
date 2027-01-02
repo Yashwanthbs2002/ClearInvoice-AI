@@ -27,10 +27,17 @@ def money(amount):
     return f"{amount:,.2f}"
 
 
-def unknown_names(connection, names):
-    """Names that match no vendor or brand, so a typing mistake is not reported as zero invoices."""
-    every_status = ("Pending", "Rejected", "Approved")
-    return [name for name in names if not find_invoices(connection, make_filters([name], every_status))]
+def check_names(connection, names):
+    """Say for each name what it matches, so that the LLM does not have to guess.
+
+    A typing mistake is then not reported as zero invoices.
+    """
+    found = {}
+    for name in names:
+        rows = find_invoices(connection, make_filters([name], ("Pending", "Rejected", "Approved")))
+        matches = sorted({f"{row['vendor_name']} (brand {row['brand']})" for row in rows})
+        found[name] = "known: " + ", ".join(matches) if matches else "not known"
+    return {"name_check": found} if found else {}
 
 
 @tool
@@ -47,13 +54,12 @@ def invoice_totals(
     filters = make_filters(names, statuses, reasons)
     with connect() as connection:
         rows = totals_by(connection, group_by, filters)
-        unknown = unknown_names(connection, names)
+        name_check = check_names(connection, names)
     return {
         "invoices": sum(row["invoices"] for row in rows),
         "amount": money(sum(row["amount"] for row in rows)),
         "groups": [row | {"amount": money(row["amount"])} for row in rows],
-        "unknown_names": unknown,
-    }
+    } | name_check
 
 
 @tool
@@ -66,12 +72,11 @@ def invoice_list(
     """
     with connect() as connection:
         rows = find_invoices(connection, make_filters(names, statuses, reasons))
-        unknown = unknown_names(connection, names)
+        name_check = check_names(connection, names)
     return {
         "invoices": len(rows),
         "shown": [row | {"amount": money(row["amount"])} for row in rows[:MAX_ROWS]],
-        "unknown_names": unknown,
-    }
+    } | name_check
 
 
 @tool

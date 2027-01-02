@@ -17,19 +17,21 @@ def database(loaded, monkeypatch):  # noqa: F811
 
 def test_totals_are_open_invoices_by_reason(database):
     result = tools.invoice_totals.invoke({})
+    assert "name_check" not in result  # nothing to check, so nothing to misread
     assert (result["invoices"], result["amount"]) == (2, "400.00")
     assert result["groups"][0] == {"name": "Packing list error", "invoices": 1, "amount": "300.00"}
 
 
 def test_unknown_name_is_reported(database):
     result = tools.invoice_totals.invoke({"names": ["blue", "blukite"]})
-    assert (result["invoices"], result["unknown_names"]) == (1, ["blukite"])
+    assert (result["invoices"], result["name_check"]["blukite"]) == (1, "not known")
 
 
 def test_known_vendor_without_open_invoices_is_not_unknown(database):
     form = {"names": ["sun"], "statuses": ["Pending"]}
     result = tools.invoice_totals.invoke(form)
-    assert (result["invoices"], result["amount"], result["unknown_names"]) == (0, "0.00", [])
+    assert (result["invoices"], result["amount"]) == (0, "0.00")
+    assert result["name_check"] == {"sun": "known: Sun Dial (brand Sunora)"}
 
 
 def test_list_is_cut_but_the_count_is_not(database, monkeypatch):
