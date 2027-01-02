@@ -9,6 +9,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 API_URL = os.environ.get("API_URL", "http://127.0.0.1:8010")
 HELP = {
     404: "The API is an older version. Press Ctrl+C in the app's terminal, then run start.ps1 again.",
+    429: "Today's AI questions are used up. Please try again tomorrow.",
     503: "The database is not running, or the Gemini key is missing.",
 }
 

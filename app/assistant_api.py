@@ -9,6 +9,7 @@ from pydantic import BaseModel, Field, ValidationError
 from app.agent import ask_agent, make_agent
 from app.answers import answer_question, make_llm
 from app.comment_sorter import KEYWORDS, sort_comment, train
+from app.daily_limit import get_limit
 from app.guide_search import GuideSearch
 from app.tools import get_search
 
@@ -35,6 +36,11 @@ def get_agent():
     return need_key(build_agent)
 
 
+def count_question():
+    if not get_limit().take():
+        raise HTTPException(status_code=429, detail="Today's questions are used up")
+
+
 class Question(BaseModel):
     question: str = Field(min_length=3, max_length=500)
     reason: str | None = None
@@ -56,6 +62,7 @@ class Comment(BaseModel):
 
 @router.post("/chat")
 def chat(body: Chat, agent: Annotated[object, Depends(get_agent)]):
+    count_question()
     return ask_agent(body.question, agent, [(message.role, message.text) for message in body.history])
 
 
@@ -67,6 +74,7 @@ def ask(
 ):
     if body.reason is not None and body.reason not in KEYWORDS:
         raise HTTPException(status_code=422, detail="Unknown reason")
+    count_question()
     return answer_question(body.question, search, llm, body.reason)
 
 
