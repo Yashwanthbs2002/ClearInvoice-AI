@@ -10,6 +10,10 @@ Open [the app](https://clearinvoice-ai.streamlit.app/). It asks for a password, 
 
 Good first question in the chat: How many bluekite invoices are open?
 
+![The dashboard with the made-up invoices](docs/dashboard.png)
+
+![The chat with an answer and where it comes from](docs/chat.png)
+
 ## The problem
 
 Checking a long invoice list by hand every day is slow. For each invoice, someone has to find the status, the reason, and who must act.
