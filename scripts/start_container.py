@@ -7,7 +7,7 @@ import time
 
 COMMANDS = [
     [sys.executable, "-m", "uvicorn", "app.api:app", "--port", "8010"],
-    [sys.executable, "-m", "streamlit", "run", "app/dashboard.py"],
+    [sys.executable, "-m", "streamlit", "run", "streamlit_app.py"],
 ]
 
 

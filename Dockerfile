@@ -18,6 +18,6 @@ RUN python -c "from chromadb.utils.embedding_functions import DefaultEmbeddingFu
 COPY . .
 
 # Only the dashboard is open to the outside. The API stays inside the container.
-ENV STREAMLIT_SERVER_ADDRESS=0.0.0.0 STREAMLIT_SERVER_HEADLESS=true
+ENV STREAMLIT_SERVER_ADDRESS=0.0.0.0 STREAMLIT_SERVER_PORT=8510 STREAMLIT_SERVER_HEADLESS=true
 EXPOSE 8510
 CMD ["python", "scripts/start_container.py"]
