@@ -13,7 +13,7 @@ All vendors and invoices in this project are made up. It is a learning project a
 ## What protects the data
 
 - The API and the agent use a database user that can only read three tables.
-- The API needs a key, and it listens only on this computer.
+- The API needs a key, and it listens only on the computer where the app runs.
 - Passwords and keys are in .env, which is not on GitHub.
 - The agent has no tool that can approve, change or delete an invoice.
 
