@@ -70,3 +70,8 @@ def test_a_second_run_asks_only_what_is_missing(tmp_path, monkeypatch, capsys):
 def test_every_question_can_be_checked():
     for item in json.loads(QUESTIONS.read_text(encoding="utf-8")):
         find_problem(item, reply("", "invoice_totals"))
+
+
+def test_not_knowing_a_known_name_is_wrong(database):  # noqa: F811
+    answer = reply("I do not know that name, but there are 2, with 400.00 in total.", "invoice_totals")
+    assert "known name" in find_problem(COUNT, answer)

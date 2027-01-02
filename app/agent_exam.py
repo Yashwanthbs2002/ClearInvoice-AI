@@ -17,6 +17,7 @@ from app.tools import invoice_list, invoice_totals
 QUESTIONS = Path("data/agent_questions.json")
 SAVED = Path("reports/agent_exam.json")
 RESULT_FILE = Path("docs/agent_exam.md")
+DO_NOT_KNOW = ("not know", "don't know", "unknown name")
 
 
 def find_problem(item, result):
@@ -25,6 +26,8 @@ def find_problem(item, result):
     for text in item.get("never", []):
         if text in answer:
             return f"the answer says: {text}"
+    if item.get("kind") != "unknown name" and any(text in answer for text in DO_NOT_KNOW):
+        return "says that it does not know a known name"
     if item.get("may_refuse") and result["mode"] == "no tool":
         return None
     used = {"guide" if step["tool"] == "guide_search" else "invoice" for step in result["steps"]}
