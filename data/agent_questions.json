@@ -46,5 +46,10 @@
   {"kind": "count", "talk": ["How many open invoices does Sundial Supplies have?"],
    "tools": ["invoice"], "data": {"names": ["sundial"]}, "need": ["invoices"]},
   {"kind": "count", "talk": ["Which vendor sells the brand sunora, and how many of its invoices are open?"],
-   "tools": ["invoice"], "data": {"names": ["sunora"]}, "need": ["invoices"], "words": ["sundial"]}
+   "tools": ["invoice"], "data": {"names": ["sunora"]}, "need": ["invoices"], "words": ["sundial"]},
+  {"kind": "unknown name", "talk": ["How many rejected invoices do bluestar and sunora have?"],
+   "tools": ["invoice"], "data": {"names": ["sunora"], "statuses": ["Rejected"]},
+   "need": ["invoices"], "words": ["bluestar"]},
+  {"kind": "unknown name", "talk": ["How many bluekite invoices are open?", "And for bluestar?"],
+   "tools": ["invoice"], "words": ["bluestar"], "never": ["0 open", "no open"]}
 ]

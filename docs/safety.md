@@ -20,7 +20,7 @@ All vendors and invoices in this project are made up. It is a learning project a
 ## What is not solved
 
 - The number check misses a right number in the wrong place, and a number written as a word. It also accepts a wrong number that the user wrote in the question.
-- The exam has only 25 questions. The questions and the rules have the same author, so a good score does not prove that the agent is always right.
+- The exam has only 27 questions. The questions and the rules have the same author, so a good score does not prove that the agent is always right.
 - The exam checks tools, numbers and some phrases. It cannot judge every sentence. In the first run it accepted an answer that said "I do not know that name" about a known brand. It was found by reading the answers, and now the exam checks for it.
 - The LLM can give a different answer to the same question on another day.
 - There is one API key for everybody. There are no user accounts, and there is no limit on the number of questions.
