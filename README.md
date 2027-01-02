@@ -74,7 +74,7 @@ You need Python 3.13, PostgreSQL, and your own Gemini key for the AI answers. Ru
     .\.venv\Scripts\python.exe -m app.set_gemini_key
     powershell -ExecutionPolicy Bypass -File start.ps1
 
-To run the tests: .\.venv\Scripts\python.exe -m pytest
+To run the tests: `.\.venv\Scripts\python.exe -m pytest`
 
 ## Folders
 
